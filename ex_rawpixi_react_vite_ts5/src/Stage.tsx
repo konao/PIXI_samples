@@ -237,6 +237,7 @@ export class PlayStage {
         this._bulletMode = "single";    // ショットモード
         this._stageNo = 1;  // ステージNo
         this.updateScoreText();
+        Key.resetKeys();
     }
 
     // 再スタート
